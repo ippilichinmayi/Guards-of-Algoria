@@ -66,7 +66,7 @@ export default function GameScreen({ onFinish }) {
   const demolish = (i) => setSlots((s) => s.map((v, k) => (k === i ? null : v)));
 
   const low = time <= 10;
-  const rows = [["/assets/gold.png", "Gold Used", `${t.spent} / ${BUDGET}`], ["🏗️", "Buildings", `${ids.length} / ${MAX_PLOTS}`],
+  const rows = [[`${import.meta.env.BASE_URL}assets/gold.png`, "Gold Used", `${t.spent} / ${BUDGET}`], ["🏗️", "Buildings", `${ids.length} / ${MAX_PLOTS}`],
     ["✨", "Total Prosperity", t.score],
     ...STATS.map((s) => [s.icon, s.label, t[s.key]])];
 
@@ -74,10 +74,10 @@ export default function GameScreen({ onFinish }) {
     <motion.div className="absolute inset-0 z-30 overflow-hidden bg-oak-900"
       initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.6 }}>
       <div className="stage select-none">
-        <img src="/game-bg.png" alt="" draggable={false} className="absolute inset-0 h-full w-full object-cover" />
+        <img src={`${import.meta.env.BASE_URL}game-bg.png`} alt="" draggable={false} className="absolute inset-0 h-full w-full object-cover" />
 
         {/* HUD */}
-        <div className={`${pill} whitespace-nowrap text-[2.1cqw]`} style={S(553, 34, 280, 64)}><Ico src="/assets/gold.png" className="h-[3.6cqw] w-[3.6cqw]" />Gold: <Num2 v={BUDGET - t.spent} /></div>
+        <div className={`${pill} whitespace-nowrap text-[2.1cqw]`} style={S(553, 34, 280, 64)}><Ico src=`${import.meta.env.BASE_URL}assets/gold.png` className="h-[3.6cqw] w-[3.6cqw]" />Gold: <Num2 v={BUDGET - t.spent} /></div>
         <div className={`${pill} whitespace-nowrap text-[2.1cqw]`} style={S(846, 34, 280, 64)}><span className="text-[2.4cqw]">🟩</span>Plots: {ids.length} / {MAX_PLOTS}</div>
         <motion.div className={`${pill} whitespace-nowrap text-[2.1cqw]`} style={S(1150, 34, 280, 64)}
           animate={low ? { scale: [1, 1.06, 1], borderColor: ["#d9a441", "#ff5a4a", "#d9a441"] } : {}}
