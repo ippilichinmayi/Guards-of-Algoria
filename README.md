@@ -181,7 +181,7 @@ npm run preview
 
 The project is deployed using **GitHub Pages**. A GitHub Actions workflow builds the Vite application and publishes the generated site when changes are pushed to the `main` branch.
 
-Live URL: **https://ippilichaymi.github.io/Guards-of-Algoria/**
+Live URL: **https://ippilichinmayi.github.io/Guards-of-Algoria/**
 
 > The Vite `base` setting is configured for the repository subpath (`/Guards-of-Algoria/`) so that bundled assets and public images resolve correctly on GitHub Pages.
 
