@@ -77,7 +77,7 @@ export default function GameScreen({ onFinish }) {
         <img src={`${import.meta.env.BASE_URL}game-bg.png`} alt="" draggable={false} className="absolute inset-0 h-full w-full object-cover" />
 
         {/* HUD */}
-        <div className={`${pill} whitespace-nowrap text-[2.1cqw]`} style={S(553, 34, 280, 64)}><Ico src=`${import.meta.env.BASE_URL}assets/gold.png` className="h-[3.6cqw] w-[3.6cqw]" />Gold: <Num2 v={BUDGET - t.spent} /></div>
+        <div className={`${pill} whitespace-nowrap text-[2.1cqw]`} style={S(553, 34, 280, 64)}><Ico src={`${import.meta.env.BASE_URL}assets/gold.png`} className="h-[3.6cqw] w-[3.6cqw]" />Gold: <Num2 v={BUDGET - t.spent} /></div>
         <div className={`${pill} whitespace-nowrap text-[2.1cqw]`} style={S(846, 34, 280, 64)}><span className="text-[2.4cqw]">🟩</span>Plots: {ids.length} / {MAX_PLOTS}</div>
         <motion.div className={`${pill} whitespace-nowrap text-[2.1cqw]`} style={S(1150, 34, 280, 64)}
           animate={low ? { scale: [1, 1.06, 1], borderColor: ["#d9a441", "#ff5a4a", "#d9a441"] } : {}}
