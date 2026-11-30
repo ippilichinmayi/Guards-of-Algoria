@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Guards of Algoria – title screen
 
     npm install
@@ -18,3 +19,6 @@ Each building is a 0/1 knapsack item; `src/data.js` holds costs, rewards and the
 ## Assets
 `public/assets/*.png` are sprites cut from your building sheet (10 buildings + 6 resource icons) with the background removed.
 The building list is scrollable and holds 10 buildings (only 5 plots), so choices matter; the best set is Farm + Market + Library + Garden (235).
+=======
+# Guards-of-Algoria
+>>>>>>> b355f7b7725f2118bc23d3270b5c857f6edc76cd
