@@ -1,12 +1,12 @@
 export const BUDGET = 100, MAX_PLOTS = 5, TIME = 90;
 
 export const STATS = [
-  { key: "pop", label: "Population", icon: "/assets/pop.png" },
-  { key: "def", label: "Defense", icon: "/assets/def.png" },
-  { key: "know", label: "Knowledge", icon: "/assets/know.png" },
-  { key: "happy", label: "Happiness", icon: "/assets/happy.png" },
-  { key: "food", label: "Food", icon: "/assets/food.png" },
-  { key: "income", label: "Gold Income", icon: "/assets/gold.png" },
+  { key: "pop", label: "Population", icon: `${import.meta.env.BASE_URL}assets/pop.png` },
+  { key: "def", label: "Defense", icon: `${import.meta.env.BASE_URL}assets/def.png` },
+  { key: "know", label: "Knowledge", icon: `${import.meta.env.BASE_URL}assets/know.png` },
+  { key: "happy", label: "Happiness", icon: `${import.meta.env.BASE_URL}assets/happy.png` },
+  { key: "food", label: "Food", icon: `${import.meta.env.BASE_URL}assets/food.png` },
+  { key: "income", label: "Gold Income", icon: `${import.meta.env.BASE_URL}assets/gold.png` },
 ];
 export const META = Object.fromEntries(STATS.map((s) => [s.key, s]));
 
@@ -22,7 +22,7 @@ export const BUILDINGS = [
   { id: "hospital", name: "Hospital", cost: 28, gives: { pop: 25, happy: 20 } },
   { id: "watchtower", name: "Watchtower", cost: 18, gives: { def: 30, happy: 5 } },
   { id: "garden", name: "Garden", cost: 15, gives: { happy: 25, food: 10 } },
-].map((b) => ({ ...b, img: `/assets/${b.id}.png` }));
+].map((b) => ({ ...b, img: `${import.meta.env.BASE_URL}assets/${b.id}.png` }));
 export const byId = Object.fromEntries(BUILDINGS.map((b) => [b.id, b]));
 export const valueOf = (b) => Object.values(b.gives).reduce((a, c) => a + c, 0);
 
