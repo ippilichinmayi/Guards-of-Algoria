@@ -25,7 +25,7 @@ export default function ResultScreen({ result, onRetry, onMenu }) {
 
   return (
     <motion.div className="absolute inset-0 z-30 overflow-y-auto bg-oak-900" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.7 }}>
-      <img src="/game-bg.png" alt="" className="fixed inset-0 h-full w-full scale-110 object-cover blur-md" />
+      <img src={`${import.meta.env.BASE_URL}game-bg.png`} alt="" className="fixed inset-0 h-full w-full scale-110 object-cover blur-md" />
       <div className="fixed inset-0 bg-black/55" />
       <div className="relative flex min-h-full items-center justify-center p-4">
         <motion.div className="w-full max-w-3xl rounded-2xl border-4 border-gold-500 bg-gradient-to-b from-parchment-100 to-parchment-300 p-6 font-display text-oak-900 shadow-2xl sm:p-8"
