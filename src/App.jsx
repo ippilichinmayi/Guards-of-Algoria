@@ -61,7 +61,7 @@ export default function App() {
         <div className="stage select-none">
           {/* Scene background, slow cinematic push-in */}
           <motion.img
-            src="/bg.png" alt="" draggable={false}
+            src={`${import.meta.env.BASE_URL}bg.png`} alt="" draggable={false}
             className="absolute inset-0 h-full w-full object-cover"
             initial={{ scale: 1.08, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
