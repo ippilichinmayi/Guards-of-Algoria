@@ -57,7 +57,7 @@ export default function ChallengeScreen({ onBack, onStart }) {
     <motion.div className="absolute inset-0 z-30 overflow-hidden bg-oak-900"
       initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.7 }}>
       <div className="stage select-none">
-        <motion.img src="/challenge-bg.png" alt="" draggable={false}
+        <motion.img src={`${import.meta.env.BASE_URL}challenge-bg.png`} alt="" draggable={false}
           className="absolute inset-0 h-full w-full object-cover"
           initial={{ scale: 1.06 }} animate={{ scale: 1 }} transition={{ duration: 1.6, ease: "easeOut" }} />
 
